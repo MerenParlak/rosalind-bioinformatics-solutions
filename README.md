@@ -20,3 +20,4 @@ Python implementations for algorithmic bioinformatics problems from the [Rosalin
 - `SPLC` - RNA Splicing
 - `LEXF` - Enumerating k-mers Lexicographically
 - `LGIS` - Longest Increasing Subsequence
+- `LONG` - Genome Assembly as Shortest Superstring
